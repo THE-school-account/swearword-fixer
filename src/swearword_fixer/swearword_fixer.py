@@ -9,8 +9,11 @@ TODO: READ the README for more specific details
 """
 
 
+
 # Define function
 def swearword_fixer (word):
+    """First checks if the character requirements are met, then
+    strips the word, then replaces each vowel with it's own unique censor."""
     if len(word) != 4:
         print("Not allowed.")
     else:
@@ -27,8 +30,6 @@ def swearword_fixer (word):
         word = word.replace("e", "#")
         word = word.replace("E", "#")
         print(word)
-# First checks if the character requirements are met, then
-# strips the word, then replaces each vowel with it's own unique censor.
 
 
 user_word = input("4 letter word please: ")
