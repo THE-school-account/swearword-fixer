@@ -11,26 +11,25 @@ TODO: READ the README for more specific details
 
 
 # Define function
-def swearword_fixer (word):
+def swearword_fixer (word_used):
     """First checks if the character requirements are met, then
     strips the word, then replaces each vowel with it's own unique censor."""
-    if len(word) != 4:
+    if len(word_used) != 4:
         print("Not allowed.")
     else:
-        word = word.strip()
-        word.replace(" ", "")
-        word = word.replace("u", "^")
-        word = word.replace("U", "^")
-        word = word.replace("a", "@")
-        word = word.replace("A", "@")
-        word = word.replace("o", "*")
-        word = word.replace("O", "*")
-        word = word.replace("i", "!")
-        word = word.replace("I", "^")
-        word = word.replace("e", "#")
-        word = word.replace("E", "#")
-        print(word)
-
+        word_used = word_used.strip()
+        word_used.replace(" ", "")
+        word_used = word_used.replace("u", "^")
+        word_used = word_used.replace("U", "^")
+        word_used = word_used.replace("a", "@")
+        word_used = word_used.replace("A", "@")
+        word_used = word_used.replace("o", "*")
+        word_used = word_used.replace("O", "*")
+        word_used = word_used.replace("i", "!")
+        word_used = word_used.replace("I", "^")
+        word_used = word_used.replace("e", "#")
+        word_used = word_used.replace("E", "#")
+        print(word_used)
 
 user_word = input("4 letter word please: ")
 swearword_fixer(user_word)
